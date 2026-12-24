@@ -19,10 +19,7 @@ These tools do NOT require any programming knowledge
 They produce output that can be directly imported into standard ANOVA and other procedures in statistical packages such as JAMOVI (free), or SPSS (widely used commercial).
 
 They aim to enable researchers who have no programming knowledge to apply theoretical models to domains such as word recognition an sensory perception
-
-They enable researchers who have no programming knowledge to explore parameters beyond the mean such as the 95th percentile that are important for exploring extremes such as 95th percentile length of hospital stay or rainfal, or income,
-
-They can be used by students to explore their own data
+They enable researchers who have no programming knowledge to explore parameters beyond the mean such as the 95th percentile that are important for exploring extremes such as 95th percentile length of hospital stay or rainfal, or income. They can be used by students to explore their own data
 
 Tools 5 - 9 can be used for economics, hydrology or any domain with skewed distribtuions far beyond human reaction time, for whihc they were originally developed
 
@@ -30,3 +27,8 @@ AI, chatgpt, was used to help create R script for the Shiny Tools. Results were 
 
 Results for Tool1 were checked against [EXCEL workbook ](https://www.icloud.com/iclouddrive/0b1nMLM6j9din-79ffixDOL_g#HypothesisTestsEffectsizeROC_Demo), Results for Tooll2 were checked against JAMOVI explorative. Results for tools 5-9 were checked against chatgpt results using Python, Results for 2 cells (id=1, tp =4, contrast =4; id=1, tp =5, contrast =5)
 
+## Feedback and discussion
+
+Comments, suggestions for improvements, discussion of the statistical methodology, and reports of errors are very welcome.
+
+Please use [GitHub Issues](https://github.com/kornbrot/PerformanceMeasuresByPredictors/issues) to contribute.
